@@ -88,11 +88,12 @@ public class CamilliDosSantos {
 
 </div>
 
+
 ### Activity Graph
 
 <div align="left">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=camilliverse&theme=tokyo-night&hide_border=true&cache_seconds=86400"/>
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=camilliverse&theme=tokyo-night&hide_border=true" />
 
 </div>
 
